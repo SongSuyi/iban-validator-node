@@ -9,7 +9,7 @@ Fast bulk IBAN checksum validator in Node: byte-level parsing, space stripping, 
 ## Run it
 
 ```sh
-node main.mjs < input.txt
+node main.ts < input.txt
 ```
 
 ---
